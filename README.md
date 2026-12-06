@@ -68,6 +68,8 @@ This table is generated from the SQLite cache. The GitHub workflow updates it af
 <!-- MA_ARTIFACT_CACHE_TABLE_START -->
 | Music Assistant release | server rev | cliairplay commit | libraop commit |
 |---|---:|---:|---:|
+| `2.11.0.dev2026120603` | [`fa91699cdcec`](https://github.com/music-assistant/server/commit/fa91699cdcec631ae93f3e2c25105030fe319e80) | none | none |
+| `2.11.0.dev2026120517` | [`4ff02283a605`](https://github.com/music-assistant/server/commit/4ff02283a605390bec949803ce6ad733af8617a6) | none | none |
 | `2.11.0.dev2026120503` | [`b84d27de6789`](https://github.com/music-assistant/server/commit/b84d27de6789cc2bde0fb97bec6ca21f2dfa1cd1) | none | none |
 | `2.11.0.dev2026120403` | [`540b641c0491`](https://github.com/music-assistant/server/commit/540b641c04919042f87613c9db4708bd0f17b89a) | none | none |
 | `2.11.0.dev2026120303` | [`b453d4e90c86`](https://github.com/music-assistant/server/commit/b453d4e90c86a236b9d9e5bb3d0620fcba99b3d6) | none | none |
@@ -141,8 +143,6 @@ This table is generated from the SQLite cache. The GitHub workflow updates it af
 | `2.11.0.dev2026092803` | [`1dfe8cc351da`](https://github.com/music-assistant/server/commit/1dfe8cc351daaadd283686f8add95a62aab4b692) | none | none |
 | `2.11.0.dev2026092703` | [`f09136859e24`](https://github.com/music-assistant/server/commit/f09136859e240fc7859160e186c2e2186e917715) | none | none |
 | `2.11.0.dev2026092603` | [`57b80e26feff`](https://github.com/music-assistant/server/commit/57b80e26feffdd88f1ce0ba2227025895d1c16b7) | none | none |
-| `2.11.0.dev2026092503` | [`736daec6d67f`](https://github.com/music-assistant/server/commit/736daec6d67f8bfd3570b1bb568cf795d87e926f) | none | none |
-| `2.11.0.dev2026092403` | [`0faf4cd102e4`](https://github.com/music-assistant/server/commit/0faf4cd102e480f137d413878189bcbe6d9d8b4b) | none | none |
 <!-- MA_ARTIFACT_CACHE_TABLE_END -->
 
 `missing` means the Music Assistant tag has an embedded binary hash, but the local cache has not seen a matching helper artifact file hash yet. This usually means the helper artifact expired before the crawler downloaded it, or the relevant workflow artifact has not been crawled yet.
