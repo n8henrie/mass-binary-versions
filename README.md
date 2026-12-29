@@ -68,6 +68,7 @@ This table is generated from the SQLite cache. The GitHub workflow updates it af
 <!-- MA_ARTIFACT_CACHE_TABLE_START -->
 | Music Assistant release | server rev | cliairplay commit | libraop commit |
 |---|---:|---:|---:|
+| `2.12.0.dev2026122903` | [`9f95091bd23c`](https://github.com/music-assistant/server/commit/9f95091bd23ce709a1381b08f9e10880e90d0cf0) | none | none |
 | `2.12.0.dev2026122803` | [`d78a9cec4406`](https://github.com/music-assistant/server/commit/d78a9cec44060c42ffd90612a745706c7c298acd) | none | none |
 | `2.12.0.dev2026122703` | [`b5ad9850515c`](https://github.com/music-assistant/server/commit/b5ad9850515c76fecd227ea113b3caa401444ed7) | none | none |
 | `2.12.0.dev2026122603` | [`fc98f5e8f031`](https://github.com/music-assistant/server/commit/fc98f5e8f031916132cacba67005ce5c945ed341) | none | none |
@@ -142,7 +143,6 @@ This table is generated from the SQLite cache. The GitHub workflow updates it af
 | `2.11.0.dev2026103004` | [`4444315b88f2`](https://github.com/music-assistant/server/commit/4444315b88f2d9a6557a24f8686d1e675da4e6b5) | none | none |
 | `2.11.0.dev2026102904` | [`3cade0343ae2`](https://github.com/music-assistant/server/commit/3cade0343ae2c0c8cffb09e59cb05492f8781a68) | none | none |
 | `2.11.0.dev2026102804` | [`ac8459794e1b`](https://github.com/music-assistant/server/commit/ac8459794e1b8bd67befed14285919ed69a68319) | none | none |
-| `2.11.0.dev2026102704` | [`5fc2327087fb`](https://github.com/music-assistant/server/commit/5fc2327087fbed5474604cb6d91fa833445d2e7e) | none | none |
 <!-- MA_ARTIFACT_CACHE_TABLE_END -->
 
 `missing` means the Music Assistant tag has an embedded binary hash, but the local cache has not seen a matching helper artifact file hash yet. This usually means the helper artifact expired before the crawler downloaded it, or the relevant workflow artifact has not been crawled yet.
